@@ -1,0 +1,14 @@
+Rule 1: Hospital Priority
+Hospitals must always receive power as they provide critical medical services. Hospital nodes have the highest priority in the grid. In any energy distribution scenario, hospitals should be served first before any other consumer nodes.
+
+Rule 2: Pump Priority
+Water pumps are essential for agriculture and drinking water supply in rural areas. Pump nodes have medium priority, second only to hospitals. Pumps should receive power after hospitals but before residential homes.
+
+Rule 3: Home Priority
+Residential homes have the lowest priority in the distribution hierarchy. Homes are disconnected first during energy shortages. While important for quality of life, homes can tolerate brief power interruptions better than critical infrastructure.
+
+Rule 4: Diesel Avoidance
+The system should maximize solar energy usage and avoid diesel generators. Solar energy is clean, renewable, and cost-effective. The grid prioritizes solar power distribution to reduce carbon emissions and operational costs.
+
+Rule 5: Shortage Handling
+During energy shortages, disconnect lowest priority nodes first. Always maintain power to higher priority nodes before lower priority nodes. This ensures critical infrastructure remains operational during supply constraints.

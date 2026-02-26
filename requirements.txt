@@ -1,0 +1,19 @@
+# Bharat-Grid AI - Real-Time Decentralized Green Energy Orchestrator
+# Core Dependencies
+
+# Streamlit - Dashboard and visualization
+streamlit>=1.28.0
+
+# Plotly - Interactive charts for dashboard
+plotly>=5.17.0
+
+# Testing frameworks
+pytest>=7.4.0
+hypothesis>=6.88.0
+
+# Data handling
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Utilities
+python-dotenv>=1.0.0
